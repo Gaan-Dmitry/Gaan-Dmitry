@@ -47,7 +47,6 @@
 [![Портфолио](https://img.shields.io/badge/gaan--developments.ru-0e061a?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgMkM2LjQ4IDIgMiA2LjQ4IDIgMTJzNC40OCAxMCAxMCAxMCAxMC00LjQ4IDEwLTEwUzE3LjUyIDIgMTIgMnptLTEgMTYuNWwtNS01IDEuNDEtMS40MUwxMSAxNC42N2w3LjU5LTcuNTlMMjAgOC41bC05IDl6IiBmaWxsPSIjZmIwODQzIi8+PC9zdmc+)](https://gaan-developments.ru)
 [![GitHub](https://img.shields.io/badge/Gaan--Dmitry-0e061a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gaan-Dmitry/)
 [![Telegram](https://img.shields.io/badge/Telegram-0e061a?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/Gaan-Dmitry)
-[![VK](https://img.shields.io/badge/ВКонтакте-0e061a?style=for-the-badge&logo=vk&logoColor=0077FF)](https://vk.com/Gaan-Dmitry)
 [![Email](https://img.shields.io/badge/gaandima55@yandex.ru-0e061a?style=for-the-badge&logo=gmail&logoColor=fb0843)](mailto:gaandima55@yandex.ru)
 
 ---
